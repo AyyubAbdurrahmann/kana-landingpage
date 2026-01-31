@@ -122,7 +122,7 @@ Kami sangat senang bisa membantu sekolah Anda mengoptimalkan proses pembelajaran
     handleKanaDemoEmailWithCustomModal(
       showCustomModal,
       emailParams,
-      customModalConfig
+      customModalConfig,
     );
   };
 
@@ -202,7 +202,7 @@ Kami sangat senang bisa membantu sekolah Anda mengoptimalkan proses pembelajaran
     <>
       {/* NAVBAR - SEKARANG FIXED DI PALING ATAS TANPA SPACE */}
       <nav className="bg-white shadow-[0_4px_4px_0_rgba(0,0,0,0.1)] fixed top-0 left-0 right-0 z-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
           <div className="flex items-center h-16 relative">
             {/* Logo */}
             <div className="flex-shrink-0 flex items-center">
@@ -247,7 +247,7 @@ Kami sangat senang bisa membantu sekolah Anda mengoptimalkan proses pembelajaran
             </div>
 
             {/* Daftar Button - Desktop */}
-            <div className="hidden md:flex items-center">
+            <div className="hidden md:flex items-center gap-3">
               <Button
                 variant="primary"
                 size="md"
@@ -256,6 +256,14 @@ Kami sangat senang bisa membantu sekolah Anda mengoptimalkan proses pembelajaran
               >
                 Daftar Sekarang
               </Button>
+              <a
+                href="/demo"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary border-2 py-1.5 px-4 flex items-center justify-center rounded-xl border-[#4EC0E6] text-[#4EC0E6] hover:bg-[#4EC0E6] hover:text-white  duration-200 hover:-translate-y-1 transition-all hover:shadow-md"
+              >
+                Coba Demo
+              </a>
             </div>
 
             {/* Mobile menu button */}
@@ -376,8 +384,6 @@ Kami sangat senang bisa membantu sekolah Anda mengoptimalkan proses pembelajaran
               ))}
             </nav>
 
-            
-           
             {/* Daftar Button - Mobile */}
             <div className="mt-6 px-4">
               <Button
