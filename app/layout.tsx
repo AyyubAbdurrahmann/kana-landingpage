@@ -12,9 +12,9 @@ export const metadata: Metadata = {
   title: "KANA",
   description: "Platform Kuis AI untuk Guru dan Siswa",
   icons: {
-    icon: "/kana.png", // favicon utama
-    shortcut: "/kana.png", // untuk browser lama
-    apple: "/kana.png", // untuk iOS/Apple Touch Icon
+    icon: "/kana.png",
+    shortcut: "/kana.png", 
+    apple: "/kana.png", 
   },
 };
 
